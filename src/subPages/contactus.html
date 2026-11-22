@@ -9,13 +9,9 @@
         <title>Colorado River Data</title>
         <link rel="icon" href="../styles/css/images/favicon.ico">
         <link href="../styles/css/river.css" rel="stylesheet">
-<<<<<<< HEAD
-        <script src="../js/eventform.js" type="module"></script>
-=======
         <link href="../styles/css/partials/eventform.css" rel="stylesheet">
         <script src="../js/eventform.js" defer></script>
         <script src="../js/river.js" defer></script>
->>>>>>> 080ab9a9ff7bf0fd5e560ce5d3404fd93afc2642
     </head>
     <body>    
         <header>
@@ -90,13 +86,20 @@
                             </div>
                                 <button class="full" type="submit">Send Form</button>
                             </form>
-                    </section>
-                </div>
+                            <div id="modal" class="modal" aria-hidden="true"
+                                role="dialog" aria-labelledby="modal-title" aria-describedby="modal-description">
+                                <div class="modal-content">
+                                    <h2 id="modal-title">Thank You?</h2>
+                                    <p>Here is the information you provided: </p>
+                                    <div id="modal-response"></div>
+                                    <button type="button" class="close-button">Close</button>
+                                </div>
+                            </div>
                 <div id="cardMiddle">
                         <h1 class="name">Contact Us</h1>
                     </div>
                     <div id="cardBottom" class="stats">
-                        <p id="status">Contact Us Bottom</p>
+                        <p id="status">Contact Us</p>
                     </div>
             </section>
         </main>
