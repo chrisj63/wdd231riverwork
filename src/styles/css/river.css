@@ -1,5 +1,6 @@
 
 @import url("partials/normalize.min.css");
+@import url("partials/variables.css");
 @import url("partials/header.css");
 @import url("partials/footer.css");
 @import url("partials/blocks.css");
