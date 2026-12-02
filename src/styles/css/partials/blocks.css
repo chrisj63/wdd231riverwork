@@ -3,17 +3,17 @@
         grid-template-columns: 1fr;   
     }
     .card {
-        background: #313131;
+        background: var(--rw-card-background-color);
         border-radius: 15px;
-        box-shadow: 0 8px 16px rgba(0,0,0,0.9);
+        box-shadow: var(--rw-box-shadow);
         width: 400px; 
         margin: 10px auto;
     }
     .indexCard {
     padding: 20px;
-    background-color: white;
+    background-color: var(--rw-color);
     margin: 3px;
-    border: 1px solid #555;
+    border: 1px solid var(--rw-index-card-border);
     text-align: center;
     justify-content: center;
     min-width: 250px;
@@ -26,9 +26,9 @@
         font-size: 1.5em;
         font-weight: bold;
         margin: -4px 0 20px 0;
-        color: white;
+        color: var(--rw-color);
         padding: 15px 0 15px 35px;
-        background-color: #5d747b;
+        background-color: var(--rw-name-background-color);
     }
 
 

@@ -1,9 +1,9 @@
     main {
         max-width: 900px;
         margin: 1rem auto;
-        border: 1px solid #ccc;
+        border: 1px solid var(--rw-border-color);
         padding: 1rem;
-        background-color: #799496;
+        background-color: var(--rw-primary-color);
         min-width: 300px;
     }
     main {

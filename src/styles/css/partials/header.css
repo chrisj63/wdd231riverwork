@@ -1,9 +1,9 @@
     header {
     max-width: 900px;
     margin: 1rem auto;
-    border: 1px solid #ccc;
+    border: 1px solid var(--rw-border-color);
     padding: 1rem;
-    background-color: #799496;
+    background-color: var(--rw-primary-color);
     min-width: 300px;
     }
 
@@ -11,12 +11,13 @@
 
         .navmobile a {
         padding: 4px;
-        color: white;
+        color: var(--rw-color);
         display: block;
         text-align: center;
         text-decoration: none;
-        border-top: 1px solid gray;
-    }
+        border-top: 1px solid var(--rw-navmobile-border-top);
+        }
+   
     
     .navbar {
         display: none;
@@ -38,7 +39,7 @@
     .bar1, .bar2, .bar3 {
         width: 30px;
         height: 4px;
-        background-color: white;
+        background-color: var(--rw-color);
         margin: 5px 0;
         transition: 0.4s;
     }

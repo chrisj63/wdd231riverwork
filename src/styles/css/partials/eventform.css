@@ -62,7 +62,7 @@ button:hover {
   gap: 0.25rem;
 }
 .field label{
-  color: #313131;
+  color: var(--rw-card-background-color);
 }
 .full {
   grid-column: 1 / -1;
@@ -77,7 +77,7 @@ button:hover {
   box-sizing: border-box;
 }
 #firstName, #lastName, #email, #comment {
-    background-color: #e9f0fe;
+    background-color: var(--rw-contact-comment-background);
 }
 #studentContainer[hidden] {
   display: none;
@@ -127,7 +127,7 @@ button:hover {
 
 /* Submitted information */
 #modal-response {
-    background: #e9f0fe;
+    background: var(--rw-contact-comment-background);
     padding: 1rem;
     border-radius: 8px;
     line-height: 1.8;

@@ -9,20 +9,11 @@
 @import url("partials/eventform.css");
 
 
-
-
 @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
     
-
-
-
-
-
-
-
     h1 {
         text-align: center;
-        color: white;
+        color: var(--rw-color);
         margin-top: 0px;
         margin-bottom: 25px;
     }
@@ -33,19 +24,19 @@
  
     @keyframes colorChange {
         from {
-            color: white;
+            color: var(--rw-color);
         }
         to {
-            color: #5a0001;
+            color: var(--rw-color-change-hover);
         }
     }
 
     @keyframes colorChange {
         from {
-            color: white;
+            color: var(--rw-color);
         }
         to {
-            color: yellow;
+            color: var(--rw-text-change-hover);
         }
     } 
 
@@ -64,7 +55,7 @@
 
     /* "Character Card" */
     label {
-        color: white;
+        color: var(--rw-color);
         padding-right: 10px;
     }
     input {
@@ -75,8 +66,8 @@
         margin: 20px;
         border: none;
         border-radius: 8px;
-        background-color: #5d747b;
-        color: white;
+        background-color: var(--rw-name-background-color);
+        color: var(--rw-color);
         font-weight: bold;
         cursor: pointer;
         transition: background-color 0.5s ease;
@@ -97,27 +88,27 @@
         text-align: center;
     }    
     .formula-card {
-        border: 1px solid #ccc;
+        border: 1px solid var(--rw-border-color);
         padding: 1rem;
         margin-bottom: 1rem;
         border-radius: 8px;
         background-color: #f9f9f9;
     }
     #cardTop {
-        background-color: white;
+        background-color: var(--rw-color);
         height: 250px;
     }
     #contactusCardTop {
-        background-color: #5d747b;
+        background-color: var(--rw-name-background-color);
         margin: 2rem;
         border-radius: 8px;
     }
     #contactform {
-        border: 1px solid #ccc;
+        border: 1px solid var(--rw-border-color);
         padding: 1rem;
         margin-bottom: 2rem;
         border-radius: 8px;
-        background-color: #5d747b;
+        background-color: var(--rw-name-background-color);
         height: auto;
         max-width: 90%;
     }
@@ -127,13 +118,6 @@
     main {
         grid-template-columns: 1fr 1fr;
     }
-    /* nav a {
-        display: inline;
-        border-top: none;
-    }
-    nav {
-        text-align: right;
-    } */
     
     .navmobile a {
         display: none;
@@ -141,25 +125,17 @@
 
      .navbar a {
         padding: 4px;
-        color: white;
+        color: var(--rw-color);
         display: block;
         text-align: center;
         text-decoration: none;
       /*  border-top: 1px solid gray; */
     } 
-    
-    /* .navbar a {
-        display: inline;
-        border-top: none;
-    } */
-    /* .navbar {
-        text-align: right;
-    }  */
 
     /* Top Drop-down Menu Styling */
         .navbar {
             display: contents;
-            background-color: #799496;
+            background-color: var(--rw-primary-color);
             /* justify-content: flex-end;
             /* background-color: #799496; */
             position: relative; 
@@ -170,7 +146,7 @@
             margin: 0;
             padding: 0;
             display: flex;
-            background-color: #799496;
+            background-color: var(--rw-primary-color);
             justify-content: flex-end;
         }
 
@@ -180,28 +156,28 @@
 
         .nav-item a {
             display: block;
-            color: white;
+            color: var(--rw-color);
             text-align: center;
             padding: 14px 20px;
             text-decoration: none;
         }
 
         .nav-item a:hover {
-            background-color: #5a0001;
+            background-color: var(--rw-color-change-hover);
         }
 
         /* Drop-down Content (Hidden by default) */
         .dropdown-content {
             display: none;
             position: absolute;
-            background-color: #799496;
+            background-color: var(--rw-primary-color);
             min-width: 160px;
-            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            box-shadow: 0px 8px 16px var(--rw-box-shadow);
             z-index: 1;
         }
 
         .dropdown-content a {
-            color: white;
+            color: var(--rw-color);
             padding: 12px 16px;
             text-decoration: none;
             display: block;
@@ -209,7 +185,7 @@
         }
 
         .dropdown-content a:hover {
-            background-color: #5a0001;
+            background-color: var(--rw-color-change-hover);
         }
 
         /* Show the drop-down menu on hover */
