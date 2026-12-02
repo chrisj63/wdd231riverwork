@@ -9,3 +9,26 @@
         width: 400px; 
         margin: 10px auto;
     }
+    .indexCard {
+    padding: 20px;
+    background-color: white;
+    margin: 3px;
+    border: 1px solid #555;
+    text-align: center;
+    justify-content: center;
+    min-width: 250px;
+    }
+    .image{
+        width: 400px;
+        border-radius: 15px 15px 0 0;
+    }
+    .name {
+        font-size: 1.5em;
+        font-weight: bold;
+        margin: -4px 0 20px 0;
+        color: white;
+        padding: 15px 0 15px 35px;
+        background-color: #5d747b;
+    }
+
+
