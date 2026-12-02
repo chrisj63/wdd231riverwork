@@ -26,18 +26,7 @@
         margin-top: 0px;
         margin-bottom: 25px;
     }
-    /* nav a {
-        padding: 4px;
-        color: white;
-        display: block;
-        text-align: center;
-        text-decoration: none;
-        border-top: 1px solid gray;
-    }
-    /* nav a:hover {
-        text-decoration: none;
-        color: #5a0001;
-    } */
+
          nav a:hover {
         animation: colorChange 0.5s forwards;
     }
@@ -51,33 +40,6 @@
         }
     }
 
-        .navmobile a {
-        padding: 4px;
-        color: white;
-        display: block;
-        text-align: center;
-        text-decoration: none;
-        border-top: 1px solid gray;
-    }
-    
-    .navbar {
-        display: none;
-    }
-
-     /* nav a:hover {
-        text-decoration: none;
-        color: #5a0001;
-    } */
-
-    .navmobile a:hover {
-        animation: colorChange 0.5s forwards;
-    }
-
-    .navbar a:hover {
-        animation: colorChange 0.5s forwards;
-    }
-
-
     @keyframes colorChange {
         from {
             color: white;
@@ -87,48 +49,6 @@
         }
     } 
 
-    footer {
-        text-align: center;
-        color: white;
-    }
-    .menu-btn {
-        cursor: pointer;
-        border: none;
-        background-color: transparent;
-    }
-    .bar1, .bar2, .bar3 {
-        width: 30px;
-        height: 4px;
-        background-color: white;
-        margin: 5px 0;
-        transition: 0.4s;
-    }
-    .change .bar1 {
-        transform: none;
-    }
-    .change .bar2 {opacity: 1;}
-    .change .bar3 {
-        transform: none;
-    }
-    .bar1 {
-        transform: translate(0, 8.5px) rotate(-45deg);
-    }
-    .bar2 {opacity: 0;}
-    .bar3 {
-        transform: translate(0, -8.5px) rotate(45deg);
-    }
-    .hide {
-            display: none;
-    }
-    .indexCard {
-    padding: 20px;
-    background-color: white;
-    margin: 3px;
-    border: 1px solid #555;
-    text-align: center;
-    justify-content: center;
-    min-width: 250px;
-    }
     .logo {
         width: 85%;
         height: 85%;
@@ -165,19 +85,6 @@
     button:hover {
         background-color: #58605a;
     }      
-
-    .image{
-        width: 400px;
-        border-radius: 15px 15px 0 0;
-    }
-    .name {
-        font-size: 1.5em;
-        font-weight: bold;
-        margin: -4px 0 20px 0;
-        color: white;
-        padding: 15px 0 15px 35px;
-        background-color: #5d747b;
-    }
     .stats {
         margin: 10px 15px 7px 35px;
         text-align: left;
@@ -185,21 +92,6 @@
     .stats p {
         margin: 5px 0;
         color: #f0f4f8;
-    }
-    .isoscelesImage {
-        width: 225px;
-        height: auto;
-        padding-top: 15px;
-    }
-    .obtuseImage {
-        width: 225px;
-        height: auto;
-        padding-top: 15px;
-    }
-    .acuteImage {
-        width: 225px;
-        height: auto;
-        padding-top: 15px;
     }
     .buttons {
         text-align: center;
@@ -325,28 +217,28 @@
             display: block;
         }
 
-    footer {
-        display: flex;       
-    }
-    .cards {
-        display: grid;
-        grid-template-columns: 1fr;   
-    }
-    .menu-btn {
-        display: none;
-    }
-    .sidesAndAngles {
+        footer {
+            display: flex;       
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: 1fr;   
+        }
+        .menu-btn {
+            display: none;
+        }
+        .sidesAndAngles {
+            display: flex;
+            gap: 25px;
+        }
+        .card {
+            width: 700px;
+        }
+        #top {
         display: flex;
-        gap: 25px;
-    }
-    .card {
-        width: 700px;
-    }
-    #top {
-    display: flex;
-    flex-direction: row;
-    }  
-    #version {
-        margin-left: auto; 
-    }
+        flex-direction: row;
+        }  
+        #version {
+            margin-left: auto; 
+        }
 }
