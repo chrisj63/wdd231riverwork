@@ -10,7 +10,7 @@
         <link rel="icon" href="./images/favicon.ico">
         <!-- <link rel="stylesheet" href="../css/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
         <link href="../styles/css/river.css" rel="stylesheet">
-        <script src="../js/river.js" type="module"></script>
+        <script src="../js/reservoir.js" type="module"></script>
     </head>
     <body>  
         <header>
@@ -61,7 +61,33 @@
             <section class="card">
                     <div id="cardTop">
                         <!-- <img class="image" src="../images/RightTrianglePageImage.png" alt="Right Triangle image"> -->
-                         <h2>Reservoir Top</h2>
+                         <h2>Reservoir</h2>
+                    </div>
+                    <div class="field">
+                        <label for="availableDate">Event Date</label>
+                        <input id="availableDate" name="availableDate" type="date" required />
+                    </div>
+                    <div id="dataCard">
+                        <table id="dataTable">
+                            <thead>
+                                <tr>
+                                    <th class="rvformsHeader" scope="col"><label>Date</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Elevation</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Storage</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Inflow</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Total Release</label></th>    
+                                </tr>
+                            </thead>
+                            <tbody id="dataTableBody">
+                                <!-- Data will be populated here by JavaScript -->
+                                 
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="5" class="rvformsFooter">Data provided by the U.S. Bureau of Reclamation</td>
+                                </tr>
+                            </tfoot>
+                        </table>
                     </div>
                     <div id="cardMiddle">
                         <h1 class="name">Reservoir</h1>
