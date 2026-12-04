@@ -39,7 +39,12 @@
             color: var(--rw-text-change-hover);
         }
     } 
-
+    h2 {
+        text-align: center;
+        color: var(--rw-h2-color);
+        margin-top: 0px;
+        margin-bottom: 25px;
+    }
     .logo {
         width: 85%;
         height: 85%;

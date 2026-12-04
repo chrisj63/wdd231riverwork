@@ -29,6 +29,7 @@
         color: var(--rw-color);
         padding: 15px 0 15px 35px;
         background-color: var(--rw-name-background-color);
+        justify-content: center;
     }
 
 
