@@ -26,7 +26,10 @@ function getDateRange(selectedDate) {
 }
 
 function filterReservoirData(jsonData, startDate, endDate) {
-    sont filteredData = jsonData.filter((entry) => {
+    const filteredData = jsonData.filter((record) => {
+        return record[0] >= startDate && record[0] <= endDate;
+    });
+    return filteredData;
 }
 
 
@@ -48,14 +51,14 @@ dateInput.addEventListener("input", function () {
         `${endDate.getFullYear()}-${string(endDate.getMonth())}`
 });
 
-    const tableBody = document.querySelector("dateTableBody");
+const tableBody = document.querySelector("dateTableBody");
 
 
 
-    console.log(inflowJson.Date);
-    console.log(storageJson.Date);
-    console.log(releaseJson.Date);
-    console.log(elevationJson.Date);
+console.log(inflowJson.Date);
+console.log(storageJson.Date);
+console.log(releaseJson.Date);
+console.log(elevationJson.Date);
 
 
 
