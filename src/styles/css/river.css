@@ -158,16 +158,14 @@
         display: block;
         text-align: center;
         text-decoration: none;
+        position: relative;
       /*  border-top: 1px solid gray; */
     } 
 
     /* Top Drop-down Menu Styling */
         .navbar {
             display: contents;
-            background-color: var(--rw-primary-color);
-            /* justify-content: flex-end;
-            /* background-color: #799496; */
-            position: relative; 
+           position: relative; 
         }
 
         .nav-list {
@@ -175,12 +173,14 @@
             margin: 0;
             padding: 0;
             display: flex;
-            background-color: var(--rw-primary-color);
+            background-color: var(--rw-nav-color);
             justify-content: flex-end;
+            border: 1px solid var(--rw-border-color);
         }
 
         .nav-item {
             position: relative;
+            border-left: 1px solid var(--rw-border-color);
         }
 
         .nav-item a {
@@ -199,7 +199,7 @@
         .dropdown-content {
             display: none;
             position: absolute;
-            background-color: var(--rw-primary-color);
+            background-color: var(--rw-nav-color);
             min-width: 160px;
             box-shadow: 0px 8px 16px var(--rw-box-shadow);
             z-index: 1;

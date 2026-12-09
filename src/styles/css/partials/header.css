@@ -9,7 +9,7 @@
 
 
 
-        .navmobile a {
+    .navmobile a {
         padding: 4px;
         color: var(--rw-color);
         display: block;
@@ -20,7 +20,18 @@
    
     
     .navbar {
-        display: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: var(--rw-nav-color);
+        border: 1px solid var(--rw-border-color);
+    }
+    .nav-list {
+        display: flex;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        width: 100%;
     }
     .navmobile a:hover {
         animation: colorChange 0.5s forwards;

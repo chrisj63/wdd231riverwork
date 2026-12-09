@@ -1,22 +1,37 @@
 :root {
+    
     --rw-primary-color: #799496;
-    --rw-border-color: #ccc;
+    
+    --rw-border-color: black;
+    
     --rw-color: white;
+    
     --rw-text-color: #313131;
-    --rw-color-change-hover: #5a0001;
+    
+
+    
     --rw-index-card-border: #555;
+    
     --rw-button-background: #bcceda;
+    
     --rw-button-hover-background: #dcead9;
+    
     --rw-contact-comment-background: #e9f0fe;
+    
     --rw-name-background-color: #5d747b;
+    
     --rw-card-background-color: #313131;
-    --rw-box-shadow: rgba(0,0,0,0.9);
-    --rw-navmobile-border-top: gray;
-    --rw-text-change-hover: yellow;
+    
+    --rw-box-shadow: rgba(0,0,0,0.9);  
+
+    --rw-color-change-hover: #D4B161;    
+    /* --rw-text-change-hover: yellow; */
+    
     --rw-h2-color: black;
     
     
-    
+    --rw-navmobile-border-top: gray;
+    --rw-nav-color: #CD982B;    
     
     
     
