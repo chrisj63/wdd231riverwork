@@ -7,10 +7,28 @@
     min-width: 300px;
     }
 
+    header h1 {
+        text-align: center;
+        color: var(--rw-color);
+        font-family: var(--rw-font-family);
+    }
 
+    header img {
+        max-width: 25%;
+        width: 110px;
+        height: auto;
+        display: flex;
+        margin: 0 auto;
+        justify-content: left;
+    }
+
+    .navmobile {
+        background-color: var(--rw-nav-color);
+        border: 1px solid var(--rw-border-color);
+    }
 
     .navmobile a {
-        padding: 4px;
+        padding: 10px;
         color: var(--rw-color);
         display: block;
         text-align: center;
