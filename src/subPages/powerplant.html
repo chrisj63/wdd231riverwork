@@ -14,7 +14,6 @@
     <body>    
         <header>
             <div id="top">
-               <!-- <img id="logo" src="../images/triLogo2.png" alt="picture of logo - right triangle"> -->
                 <h1>Colorado River Data</h1>
             </div>
             <button class="menu-btn">
@@ -38,11 +37,8 @@
                         <div class="dropdown-content">
                             <a href="./programmers.html">The Programmers</a>
                             <a href="./contactus.html">Contact Us</a>
-                            <a href="./formula.html">Our Formulas</a>
                         </div>
                     </li>
-                    <!-- <li class="nav-item"><a href="../eventform/index.html">Contact Us</a></li>
-                    <li class="nav-item"><a href="./subPages/formula.html">Formulas</a></li> -->
                 </ul>
             </nav>
             
@@ -53,26 +49,51 @@
                 <a href="./diversion.html">Diversion</a>
                 <a href="./programmers.html">The Programmers</a>
                 <a href="./contactus.html">Contact Us</a>
-                <a href="./formula.html">Formulas</a>
             </nav>
         </header>
-        <main class="cards">
-            <section class="card">
-                <div id="cardTop">
-                   <!-- <img class="isoscelesImage" src="../images/RightTrianglePageImage.png" alt="Isosceles Triangle image"> -->
-                    <h2>Power Plant Top</h2>
-                </div>
-                <div id="cardMiddle">
-                    <h1 class="name">Power Plant</h1>
-                </div>
-                <div id="cardBottom" class="stats">
-                    <p></p>
-                </div>
-            </section>   
-        </main>
+       <main class="cards">
+        <section class="card">
+            <div id="cardTop">
+                <h2>Power Plant: Glen Canyon Dam Power Plant</h2>
+                <section id="dataTableSection">
+                    <table id="dataTable">
+                        <thead>
+                            <tr>
+                                <th class="rvformsHeader" scope="col"><label>Date</label></th>
+                                <th class="rvformsHeader" scope="col"><label>Energy</label></th>
+                            </tr>
+                        </thead>
+                        <tbody id="dataTableBody">
+                            <!-- Data will be populated here by JavaScript -->
+
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2" class="rvformsFooter">Data provided by the U.S. Bureau of Reclamation</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </section>
+                </br>
+            </div>
+            <div class="field">
+                <label for="availableDate">Event Date</label>
+                <input id="availableDate" name="availableDate" type="date" required />
+                <p>Enter date prior to November 17, 2026. Date plus 6 days will display.</p>
+            </div>
+            <div id="dataCard">
+            </div>
+            <div id="cardMiddle">
+                <h1 class="name">Power Plant</h1>
+            </div>
+            <div id="cardBottom" class="stats">
+                <p id="status"></p>
+            </div>
+        </section>
+    </main>
         <footer>
             <p>&copy; 2026 Colorado River Data consultants. All Rights Reserved.</p>
-            <p id="version">40 Day Display version 0.3</p>
+            <p id="version">40 Day Display version 0.4</p>
         </footer>
     </body>
 </html>

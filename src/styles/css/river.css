@@ -59,8 +59,9 @@
     }
 
     /* "Character Card" */
+
     label {
-        color: var(--rw-color);
+        color: var(--rw-text-color);
         padding-right: 10px;
     }
     input {
@@ -101,7 +102,7 @@
     }
     #cardTop {
         background-color: var(--rw-color);
-        height: 250px;
+        height: auto;
     }
     #contactusCardTop {
         background-color: var(--rw-name-background-color);
@@ -118,6 +119,29 @@
         max-width: 90%;
     }
 
+    #dataTable {
+        width: 95%;
+        max-width: 100%;
+        margin: 0 auto;
+        border-collapse: collapse;
+        text-align: center;
+    }
+    #dataTableSection {
+        display: flex;
+        justify-content: center;
+        padding: 0 0.5rem;
+    }
+    #dataTable th,
+    #dataTable td {
+        border: 1px solid var(--rw-border-color, #444444);
+        padding: 0.5rem 0.6rem;
+    }
+    #dataTable th label {
+        padding-right: 0;
+    }
+    .field {
+        color: white;
+    }
 
 @media screen and (min-width: 750px) {
     main {
