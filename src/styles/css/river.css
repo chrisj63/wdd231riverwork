@@ -2,13 +2,8 @@
 @import url("partials/variables.css");
 @import url("partials/header.css");
 @import url("partials/footer.css");
-@import url("partials/blocks.css");
 @import url("partials/base.css");
 @import url("partials/layout.css");
-@import url("partials/eventform.css");
-
-
-@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
 h1 {
     text-align: center;
@@ -117,6 +112,11 @@ button:focus-visible {
     margin: 0 auto;
     border-collapse: collapse;
     text-align: center;
+    table-layout: fixed;
+}
+
+#dataTable tbody tr {
+    height: 2.75rem;
 }
 
 #dataTableSection {
