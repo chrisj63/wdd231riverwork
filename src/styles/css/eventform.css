@@ -1,3 +1,5 @@
+@import url("partials/variables.css");
+
 body {
   margin: 0;
   padding: 0;
@@ -21,12 +23,6 @@ main {
   grid-template-columns: 1fr;
 }
 
-
-/* body {
-  font-family: Arial, sans-serif;
-  background:  #bcceda;
-  margin: 0;
-} */
 form {
   display: grid;
   grid-template-columns: 1fr;
@@ -57,6 +53,7 @@ button {
   background: var(--rw-button-background);
   transition: background 0.5s ease;
   margin-top: 10px;
+  border: 1px solid var(--rw-border-color);
 }
 
 button:hover {
@@ -75,6 +72,14 @@ button:hover {
 
 .full {
   grid-column: 1 / -1;
+}
+
+
+#cardMiddle {
+  border: 1px solid var(--rw-border-color);
+  padding: 1rem;
+  margin: 1rem auto;
+  border-radius: 8px;
 }
 
 #ticketform {
@@ -109,6 +114,7 @@ button:hover {
 }
 
 #cuCardLabel {
+  margin-top: 1rem;
   color: var(--rw-color);
   text-align: center;
 }
