@@ -20,18 +20,20 @@ h2 {
 }
 
 .logo {
-    width: 85%;
-    height: 85%;
-}
-
-#logo {
-    width: 250px;
-    height: 200px;
+    position: absolute;
+    top: 5px;
+    left: 5rem;
+    width: 80px;
+    height: auto;
+    padding: 10px;
 }
 
 #top {
+    width: 100%;
+    justify-content: center;
     display: flex;
     flex-direction: column;
+    padding-top: 6.45rem;
 }
 
 /* "Character Card" */
@@ -140,6 +142,7 @@ button:focus-visible {
 }
 
 header {
+    position: relative;
     max-width: 900px;
     margin: 1rem auto;
     border: 1px solid var(--rw-border-color);
@@ -156,7 +159,6 @@ header h1 {
 
 header img {
     max-width: 25%;
-    width: 110px;
     height: auto;
     display: flex;
     margin: 0 auto;
@@ -176,6 +178,7 @@ header img {
 
 .navmobile {
     display: block;
+    margin-top: 4rem;
     background-color: var(--rw-nav-color);
     border: 1px solid var(--rw-border-color);
 }
@@ -196,6 +199,7 @@ header img {
 
 .navbar {
     display: none;
+    margin-top: 4rem;
     justify-content: space-between;
     align-items: center;
     background-color: var(--rw-nav-color);
@@ -359,8 +363,11 @@ header img {
     }
 
     #top {
+        width: 100%;
+        justify-content: center;
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
+        padding-top: 0;
     }
 
     #version {
