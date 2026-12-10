@@ -1,27 +1,31 @@
     .cards {
         display: grid;
-        grid-template-columns: 1fr;   
+        grid-template-columns: 1fr;
     }
+
     .card {
         background: var(--rw-card-background-color);
         border-radius: 15px;
         box-shadow: var(--rw-box-shadow);
-        width: 400px; 
+        width: 400px;
         margin: 10px auto;
     }
+
     .indexCard {
-    padding: 20px;
-    background-color: var(--rw-color);
-    margin: 3px;
-    border: 1px solid var(--rw-index-card-border);
-    text-align: center;
-    justify-content: center;
-    min-width: 250px;
+        padding: 20px;
+        background-color: var(--rw-color);
+        margin: 3px;
+        border: 1px solid var(--rw-index-card-border);
+        text-align: center;
+        justify-content: center;
+        min-width: 250px;
     }
-    .image{
-        width: 400px;
+
+    .programer-image {
+        width: 200px;
         border-radius: 15px 15px 0 0;
     }
+
     .name {
         font-size: 1.5em;
         font-weight: bold;
@@ -31,5 +35,3 @@
         background-color: var(--rw-name-background-color);
         justify-content: center;
     }
-
-
