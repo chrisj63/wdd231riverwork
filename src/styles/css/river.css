@@ -17,20 +17,6 @@ h1 {
     margin-bottom: 25px;
 }
 
-nav a:hover {
-    animation: colorChange 0.5s forwards;
-}
-
-@keyframes colorChange {
-    from {
-        color: var(--rw-color);
-    }
-
-    to {
-        color: var(--rw-color-change-hover);
-    }
-}
-
 h2 {
     text-align: center;
     color: var(--rw-h2-color);
@@ -69,15 +55,17 @@ button {
     margin: 20px;
     border: none;
     border-radius: 8px;
-    background-color: var(--rw-name-background-color);
+    background-color: var(--rw-button-background);
     color: var(--rw-color);
     font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.5s ease;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-button:hover {
-    background-color: #58605a;
+button:hover,
+button:focus-visible {
+    background-color: var(--rw-button-hover-background);
+    color: var(--rw-hover-text-color);
 }
 
 .stats {
@@ -175,6 +163,17 @@ header img {
     justify-content: left;
 }
 
+.navmobile a:hover,
+.navmobile a:focus-visible,
+.navbar a:hover,
+.navbar a:focus-visible,
+.dropdown-content a:hover,
+.dropdown-content a:focus-visible {
+    background-color: var(--rw-nav-hover-background);
+    color: var(--rw-hover-text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
 .navmobile {
     display: block;
     background-color: var(--rw-nav-color);
@@ -211,17 +210,14 @@ header img {
     width: 100%;
 }
 
-.navmobile a:hover {
-    animation: colorChange 0.5s forwards;
-}
-
-.navbar a:hover {
-    animation: colorChange 0.5s forwards;
-}
-
 .menu-btn {
     cursor: pointer;
     border: none;
+    background-color: transparent;
+}
+
+.menu-btn:hover,
+.menu-btn:focus-visible {
     background-color: transparent;
 }
 
@@ -309,7 +305,7 @@ header img {
     }
 
     .nav-item a:hover {
-        background-color: var(--rw-color-change-hover);
+        background-color: var(--rw-button-hover-background);
     }
 
     /* Drop-down Content (Hidden by default) */
@@ -332,7 +328,7 @@ header img {
     }
 
     .dropdown-content a:hover {
-        background-color: var(--rw-color-change-hover);
+        background-color: var(--rw-button-hover-background);
     }
 
     /* Show the drop-down menu on hover */
