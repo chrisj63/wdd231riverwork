@@ -169,7 +169,7 @@ header img {
 .navbar a:focus-visible,
 .dropdown-content a:hover,
 .dropdown-content a:focus-visible {
-    background-color: var(--rw-nav-hover-background);
+    background-color: var(--rw-button-hover-background);
     color: var(--rw-hover-text-color);
     transition: background-color 0.3s ease, color 0.3s ease;
 }
