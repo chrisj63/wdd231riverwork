@@ -209,6 +209,7 @@ getDataButton?.addEventListener("click", handleLoadReservoirData);
 dateInput?.addEventListener("change", handleLoadReservoirData);
 
 // Initial render
+renderReservoirTable(FALLBACK_ROWS);
 handleLoadReservoirData();
 
 
