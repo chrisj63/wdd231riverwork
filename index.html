@@ -18,17 +18,17 @@
 </head>
 
 <body>
+    <section class="body1">
     <header>
-        <!-- <img class="logo" src="./src/styles/css/images/CRPLogo_clear.webp" alt="Colorado River Project Logo"> -->
         <div id="top">
             <img class="logo" src="./src/styles/css/images/CRPLogo_clear_white.webp" alt="Colorado River Project Logo">
             <h1 class="page-title">Colorado River Data</h1>
+            <button class="menu-btn" aria-label="Open mobile navigation" aria-expanded="false" aria-controls="navmobile">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+            </button>
         </div>
-        <button class="menu-btn" aria-label="Open mobile navigation" aria-expanded="false" aria-controls="navmobile">
-            <div class="bar1"></div>
-            <div class="bar2"></div>
-            <div class="bar3"></div>
-        </button>
         <nav class="navbar">
             <ul class="nav-list">
                 <li class="nav-item"><a href="./index.html">Home</a></li>
@@ -36,8 +36,6 @@
                     <a href="javascript:void(0)">Data Pages &#9662;</a>
                     <div class="dropdown-content">
                         <a href="./src/subPages/reservoir.html">Reservoir</a>
-                        <a href="./src/subPages/powerplant.html">Power Plant</a>
-                        <a href="./src/subPages/diversion.html">Diversion</a>
                     </div>
                 </li>
                 <li class="nav-item dropdown">
@@ -53,25 +51,14 @@
         <nav class="navmobile">
             <a href="./index.html">Home</a>
             <a href="./src/subPages/reservoir.html">Reservoir</a>
-            <a href="./src/subPages/powerplant.html">Power Plant</a>
-            <a href="./src/subPages/diversion.html">Diversion</a>
             <a href="./src/subPages/programmers.html">The Programmers</a>
+            <a href="./src/subPages/contactus.html">Contact Us</a>
         </nav>
     </header>
     <main>
         <section id="reservoir" class="indexCard">
             <a href="./src/subPages/reservoir.html">
                 <H2>Reservoir Page</H2>
-            </a>
-        </section>
-        <section id="powerplant" class="indexCard">
-            <a href="./src/subPages/powerplant.html">
-                <H2>Power Plant Page</H2>
-            </a>
-        </section>
-        <section id="diversion" class="indexCard">
-            <a href="./src/subPages/diversion.html">
-                <H2>Diversion Page</H2>
             </a>
         </section>
         <section id="contactus" class="indexCard">
@@ -81,9 +68,10 @@
         </section>
     </main>
     <footer>
-        <p>&copy; 2026 Colorado River Data consultants. All Rights Reserved.</p>
+        <p>&copy; 2026 Colorado River Data consultants.</p>
         <p id="version">40 Day Display version 0.5</p>
     </footer>
+    </section>
 </body>
 
 </html>

@@ -20,97 +20,95 @@
 </head>
 
 <body>
-    <header>
-        <div id="top">
-            <img class="logo" src="../../src/styles/css/images/CRPLogo_clear_white.webp" alt="Colorado River Project Logo">
-            <h1 class="page-title">Colorado River Data</h1>
-        </div>
-        <button class="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navmobile">
-            <div class="bar1"></div>
-            <div class="bar2"></div>
-            <div class="bar3"></div>
-        </button>
-        <nav class="navbar">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="../../index.html">Home</a></li>
-                <li class="nav-item dropdown">
-                    <a href="javascript:void(0)">Data Pages &#9662;</a>
-                    <div class="dropdown-content">
-                        <a href="./reservoir.html">Reservoir</a>
-                        <a href="./powerplant.html">Power Plant</a>
-                        <a href="./diversion.html">Diversion</a>
-                    </div>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="javascript:void(0)">About Us &#9662;</a>
-                    <div class="dropdown-content">
-                        <a href="./programmers.html">The Programmers</a>
-                        <a href="./contactus.html">Contact Us</a>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-
-        <nav class="navmobile hide">
-            <a href="../../index.html">Home</a>
-            <a href="./reservoir.html">Reservoir</a>
-            <a href="./powerplant.html">Power Plant</a>
-            <a href="./diversion.html">Diversion</a>
-            <a href="./programmers.html">The Programmers</a>
-            <a href="./contactus.html">Contact Us</a>
-        </nav>
-    </header>
-    <main class="cards">
-        <section class="card">
-            <div id="cardTop">
-                <h2>Flaming Gorge Reservoir</h2>
-                <section id="dataTableSection">
-                    <table id="dataTable">
-                        <thead>
-                            <tr>
-                                <th class="rvformsHeader" scope="col"><label>Date</label></th>
-                                <th class="rvformsHeader" scope="col"><label>Elevation</label></th>
-                                <th class="rvformsHeader" scope="col"><label>Storage</label></th>
-                                <th class="rvformsHeader" scope="col"><label>Inflow</label></th>
-                                <th class="rvformsHeader" scope="col"><label>Total Release</label></th>
-                            </tr>
-                        </thead>
-                        <tbody id="dataTableBody">
-                            <!-- Data will be populated here by JavaScript -->
-
-                        </tbody>
-                        <tfoot>
-                            <tr>
-                                <td colspan="5" class="rvformsFooter">Data provided by the U.S. Bureau of Reclamation
-                                </td>
-                            </tr>
-                        </tfoot>
-                    </table>
-                </section>
-                </br>
+    </section class="body1">
+        <header>
+            <div id="top">
+                <img class="logo" src="../styles/css/images/CRPLogo_clear_white.webp" alt="Colorado River Project Logo">
+                <h1 class="page-title">Colorado River Data</h1>
+                <button class="menu-btn" aria-label="Open mobile navigation" aria-expanded="false" aria-controls="navmobile">
+                    <div class="bar1"></div>
+                    <div class="bar2"></div>
+                    <div class="bar3"></div>
+                </button>
             </div>
-            <div class="field">
-                <label for="availableDate">Event Date</label>
-                <input id="availableDate" name="availableDate" type="date" required />
-                <div class="para">
-                    <p>Enter date prior to October 1, 2026.&nbsp;</p>
-                    <p>40 days of data will display.</p>
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="../../index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="javascript:void(0)">Data Pages &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="./reservoir.html">Reservoir</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="javascript:void(0)">About Us &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="./programmers.html">The Programmers</a>
+                            <a href="./contactus.html">Contact Us</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <nav class="navmobile hide">
+                <a href="../../index.html">Home</a>
+                <a href="./reservoir.html">Reservoir</a>
+                <a href="./programmers.html">The Programmers</a>
+                <a href="./contactus.html">Contact Us</a>
+            </nav>
+        </header>
+        <main class="cards">
+            <section class="card">
+                <div id="cardTop">
+                    <h2>Flaming Gorge Reservoir</h2>
+                    <section id="dataTableSection">
+                        <table id="dataTable">
+                            <thead>
+                                <tr>
+                                    <th class="rvformsHeader" scope="col"><label>Date</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Elevation</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Storage</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Inflow</label></th>
+                                    <th class="rvformsHeader" scope="col"><label>Total Release</label></th>
+                                </tr>
+                            </thead>
+                            <tbody id="dataTableBody">
+                                <!-- Data will be populated here by JavaScript -->
+
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="5" class="rvformsFooter">Data provided by the U.S. Bureau of Reclamation
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </section>
+                    </br>
                 </div>
-            </div>
-            <div id="dataCard">
-            </div>
-            <div id="cardMiddle">
-                <h2 class="name">Reservoir</h2>
-            </div>
-            <div id="cardBottom" class="stats">
-                <p id="status"></p>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 Colorado River Data consultants. All Rights Reserved.</p>
-        <p id="version">40 Day Display version 0.5</p>
-    </footer>
+                <div class="field">
+                    <label for="availableDate">Event Date</label>
+                    <input id="availableDate" name="availableDate" type="date" required />
+                    <div class="para">
+                        <p>Enter date prior to October 1, 2026.&nbsp;</p>
+                        <p>40 days of data will display.</p>
+                    </div>
+                </div>
+                <div id="dataCard">
+                </div>
+                <div id="cardMiddle">
+                    <h2 class="name">Reservoir</h2>
+                </div>
+                <div id="cardBottom" class="stats">
+                    <p id="status"></p>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Colorado River Data consultants.</p>
+            <p id="version">40 Day Display version 0.5</p>
+        </footer>
+    </section>
 </body>
 
 </html>
