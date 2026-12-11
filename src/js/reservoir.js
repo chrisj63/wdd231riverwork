@@ -1,6 +1,8 @@
 const dateInput = document.getElementById("availableDate");
 const tableBody = document.getElementById("dataTableBody");
 const getDataButton = document.getElementById("getReservoirData");
+const reservoir_date_key = "reservoirSelectedDate";
+
 
 const JSON_SOURCES = {
     inflow: "../js/JSON%20Files/fg-inflow.JSON",
@@ -18,6 +20,12 @@ const FALLBACK_ROWS = [
     { date: "2026-12-06", elevation: "3,521.20 ft", storage: "6,772,400 AF", inflow: "8,290 cfs", release: "11,000 cfs" },
     { date: "2026-12-07", elevation: "3,520.98 ft", storage: "6,760,800 AF", inflow: "8,500 cfs", release: "10,850 cfs" }
 ];
+
+const savedDate = localStorage.getItem(reservoir_date_key);
+if (savedDate) {
+    dateInput.value = savedDate;
+}
+
 
 let reservoirMaps = null;
 
@@ -206,7 +214,17 @@ async function handleLoadReservoirData() {
 }
 
 getDataButton?.addEventListener("click", handleLoadReservoirData);
-dateInput?.addEventListener("change", handleLoadReservoirData);
+
+
+dateInput?.addEventListener("change", () => {
+    const selectedDate = dateInput.value;
+    if (selectedDate) {
+        localStorage.setItem(reservoir_date_key, selectedDate);
+    }
+    handleLoadReservoirData();
+});
+
+
 
 // Initial render
 renderReservoirTable(FALLBACK_ROWS);
