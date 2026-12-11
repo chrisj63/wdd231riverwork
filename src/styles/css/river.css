@@ -20,7 +20,7 @@ h2 {
     margin-bottom: 25px;
 }
 
- .logo {
+.logo {
     /* position: absolute; */
     top: 5px;
     left: 1rem;
@@ -32,6 +32,9 @@ h2 {
 
 .body1 {
     display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 #top {
@@ -261,18 +264,20 @@ header img {
 }
 
 .para {
-        Display: flex;
-        flex-direction: column;
-        margin-left: 2em;
-    }
+    Display: flex;
+    flex-direction: column;
+    margin-left: 2em;
+}
+
 .cards {
     display: grid;
     grid-template-columns: 1fr;
     width: fit-content;
 }
+
 .card {
     /* width: 530px; */
-    width:fit-content;
+    width: fit-content;
     min-width: 480px;
 }
 
@@ -282,16 +287,11 @@ header img {
     }
 
     h1 {
-    text-align: center;
-    color: var(--rw-color);
-    margin-top: 0px;
-    margin-bottom: 0px;
-    display: flex;
-    }
-
-    .body1 {
-        display: block;
-        max-width: 900px;
+        text-align: center;
+        color: var(--rw-color);
+        margin-top: 0px;
+        margin-bottom: 0px;
+        display: flex;
     }
 
     .navmobile {
@@ -401,8 +401,8 @@ header img {
     }
 
     .para {
-            flex-direction: row;
-        }
+        flex-direction: row;
+    }
 
     #top {
         width: 75%;
@@ -422,6 +422,6 @@ header img {
         border: 1px solid var(--rw-border-color, #444444);
         padding: 0.75rem 0.75rem;
         width: fit-content;
-        margin:auto
-}
+        margin: auto
+    }
 }
