@@ -108,7 +108,7 @@ function formatLocalDate(date) {
     return `${yyyy}-${mm}-${dd}`;
 }
 
-function getDateRangeInclusive(startDateStr, daysAhead = 6) {
+function getDateRangeInclusive(startDateStr, daysAhead = 39) {
     const start = parseLocalDate(startDateStr);
     const dates = [];
 
@@ -143,7 +143,7 @@ function formatNumber(rawValue, decimals, suffix = "") {
 }
 
 function buildReservoirRows(startDateInput, { inflowMap, elevationMap, storageMap, releaseMap }) {
-    const dateRange = getDateRangeInclusive(startDateInput, 6);
+    const dateRange = getDateRangeInclusive(startDateInput, 39);
 
     return dateRange.map((date) => ({
         date,
@@ -159,7 +159,7 @@ function renderReservoirTable(rows = FALLBACK_ROWS) {
 
     tableBody.innerHTML = "";
 
-    rows.slice(0, 7).forEach((entry) => {
+    rows.slice(0, 39).forEach((entry) => {
         const tr = document.createElement("tr");
         const cells = [
             entry.date,
